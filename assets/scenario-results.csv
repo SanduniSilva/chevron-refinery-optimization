@@ -1,0 +1,16 @@
+Metric,Unit,Sweet-crude benchmark,Optimized slate (10 ppm),Tighter sulfur (8 ppm)
+Contribution margin,USD/day,1975913.84,3025276.83,2361982.55
+Gasoline sulfur,ppm,7.32767,10.0,8.0
+Gasoline sulfur cap,ppm,10,10,8
+Distillation used,bbl/day,299500.0,327705.4936,334283.3387
+Heavy conversion used,t/day,10023.2187,13000.0,11542.9939
+Bakken,t/day,11134.3111,3099.2265,11134.3111
+Domestic Sweet,t/day,8664.6804,8664.6804,8664.6804
+HOOPS Blend,t/day,0.0,9839.6982,4740.4094
+Thunder Horse,t/day,9712.2795,9712.2795,9712.2795
+Liza,t/day,10142.55,10142.55,10142.55
+Cold Lake Blend,t/day,0.0,2787.3916,0.0
+Gasoline,t/day,13452.7361,14609.7247,14960.1862
+Jet fuel,t/day,8201.6133,8521.0945,9082.9502
+Diesel,t/day,11230.9699,12847.602,12639.2508
+Fuel oil,t/day,4295.6651,5571.4286,4946.9974
